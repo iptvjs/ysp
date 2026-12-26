@@ -1,4 +1,4 @@
-name: Refresh ysp-live playlists
+name: Refresh ysp-live Playlists
 
 on:
   schedule:
